@@ -1,0 +1,13 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI","Noto Sans SC",sans-serif;color:#1d2433;line-height:1.6;background:#fff}
+.draft{background:#fff3c4;text-align:center;padding:6px 12px;font-size:14px}
+header{border-bottom:3px solid #b3202a}.top,nav,main{max-width:1040px;margin:auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-top:14px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700;color:#14284b;text-decoration:none}.logo{border:2px dashed #999;border-radius:8px;padding:8px;font-size:12px;color:#666}
+.langs a{margin-left:12px;color:#14284b;font-size:14px}.langs a[aria-current]{font-weight:700}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;padding-top:10px;padding-bottom:10px}nav a{color:#1d2433;text-decoration:none}nav a[aria-current]{color:#b3202a;font-weight:700}
+.hero{background:#14284b;color:#fff;text-align:center;padding:72px 20px}.hero.small{padding:32px 20px}.hero h1{margin:0 auto;max-width:760px;line-height:1.25}
+.btn{display:inline-block;background:#b3202a;color:#fff;padding:10px 24px;border-radius:6px;text-decoration:none}
+section{padding:20px 0;border-bottom:1px solid #eee}h2{color:#14284b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{border:1px solid #e3e6ee;border-radius:10px;padding:16px}
+.ph{background:#fff3c4;padding:0 4px;border-radius:3px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid #dde1ea;padding:8px 10px;text-align:left}
+footer{background:#14284b;color:#fff;text-align:center;padding:20px;font-size:14px;margin-top:30px}
