@@ -9,5 +9,5 @@ nav{display:flex;flex-wrap:wrap;gap:4px 20px;padding-top:10px;padding-bottom:10p
 .btn{display:inline-block;background:#9b1c24;color:#fff;padding:10px 24px;border-radius:6px;text-decoration:none}
 section{padding:20px 0;border-bottom:1px solid #eee}h2{color:#14284b}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{border:1px solid #e3e6ee;border-radius:10px;padding:16px}
-.ph{background:#fff3c4;padding:0 4px;border-radius:3px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid #dde1ea;padding:8px 10px;text-align:left}
+td:first-child,th:first-child{white-space:nowrap}.ph{background:#fff3c4;padding:0 4px;border-radius:3px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid #dde1ea;padding:8px 10px;text-align:left}
 footer{background:#14284b;color:#fff;text-align:center;padding:20px;font-size:14px;margin-top:30px}
